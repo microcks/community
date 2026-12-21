@@ -6,7 +6,7 @@
 - **APAC-friendly Meeting:** Second Thursday of each month  
   - Time: 9–10 a.m. CET / 1:30–2:30 p.m. Bengaluru (IST)
 - **America-friendly Meeting:** Fourth Thursday of each month  
-  - Time: 6–7 p.m. CET / 1–2 p.m. EST / 9–10 a.m. PST
+  - Time: 6–7 p.m. CET / 12–2 p.m. EST / 9–10 a.m. PST
 
 ## 2. Find the Meeting Agenda
 Visit our [meeting agenda page](https://zoom-lfx.platform.linuxfoundation.org/meetings/microcks?view=month) and choose the meeting that best fits your schedule (or join both!):
